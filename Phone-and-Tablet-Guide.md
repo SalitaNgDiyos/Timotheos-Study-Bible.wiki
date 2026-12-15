@@ -133,6 +133,20 @@
 
 ## Updates
 
+### One reinstall for the new signing key (December 2026)
+
+Timotheos for Android now has a new, safer signing key. Android cannot install it over an older Timotheos, so one reinstall is needed. Later updates install as usual.
+
+- In the old app open *Options → Backup & Restore*. Tick everything you want to keep. **Bibles**, **My User Modules**, **Installed Add-ons** and **Imported Library Modules** are not ticked at first.
+
+- Choose a folder outside the app, such as Downloads or Drive, and tap **Save Local Backup**. Check that the file is there.
+
+- Uninstall Timotheos. This erases its data on the phone, so do it only after the backup.
+
+- Install the new Android file from the Releases page of Timotheos on GitHub.
+
+- On the first screen tap **Restore from backup…** and choose your file.
+
 By default all Internet activity is turned off (*Options → Internet & Privacy*). When Internet access is enabled, a new version number of Timotheos is released once a day, at 12 am Manila time, on days with changes. Fixes made during the day come at once as **builds** of the same version (for example *0.6.189 · build 812*): the card at start-up and *More → Help → Check for updates* offer them, so you can update whenever you choose. Untick *Include today's builds* there to get only the daily releases.
 
 
