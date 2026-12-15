@@ -43,8 +43,11 @@
 
 ## Quiet Reader
 
-![Timotheos Phone Quiet Reader and Watchmaker Toolbar](images/phone-quiet-reader.svg)
-*Quiet Reader with Watchmaker top toolbar (Brushed Metal & Matte Enamel keycaps), Paragraph / One-per-line mode, Floating Nav Pill, and Global Phone Skin Studio.*
+![Timotheos Android Quiet Reader](images/android-quiet-reader.jpg)
+*Quiet Reader on Android with the Watchmaker top toolbar, highlighted verse, and floating navigation pill.*
+
+![Timotheos Android Tools Menu](images/android-tools-menu.jpg)
+*More menu: one-tap access to Library, Bible & Book Search, Commentary, My Study, Parallel Bibles, Read Aloud, Quiet Time Mode, and Present to TV.*
 
 - Tap the page to show the top strip: Back, Forward, the place, Search and More. It hides again by itself.
 
@@ -61,8 +64,8 @@
 
 ## Reading
 
-![Timotheos Phone Reading View, Smart TV Presenter and Word Corrections](images/phone-tools-tv.svg)
-*Phone Reading View controls, Smart TV Landscape Presenter (Bible & Library Books + Piper Natural Voices), and Word Correction handoff (Email or silent TBM Developer Mode).*
+![Timotheos Android Read Aloud Player](images/android-read-aloud.jpg)
+*Read Aloud on Android: verse-by-verse narration with live verse highlighting and floating playback controls.*
 
 - **Several Bibles**: **Parallel Bibles** shows up to 8 Bibles verse by verse (stacked on the phone). The older two-Bible view (one above the other) was removed in 0.6.126.
 
@@ -104,6 +107,12 @@
 ---
 
 ## Library, search and study
+
+![Timotheos Android Offline Bible Search](images/android-bible-search.jpg)
+*Offline Bible Search with book-by-book distribution chart, range filters, and instant verse-list export.*
+
+![Timotheos Android Library Book Reader](images/android-library-book.jpg)
+*Library Book Reader showing formatted book text, navigation links, and Read Aloud.*
 
 - **Library**: your commentaries, dictionaries, books, devotionals and maps, in groups along the top (the same groups as on the computer). Tap **Groups…** under the list to make your own groups and choose the group of each module. Devotionals open at today's reading.
 
@@ -241,6 +250,9 @@ Open a theWord book, dictionary or commentary's properties (the **ⓘ** button),
 Tap a verse reference inside a word pop-up or a dictionary entry and the pop-up closes and the Bible shows that verse, selected. The Bible is taken from your Old Testament, New Testament, or Deuterocanon / Apocrypha verse-link list (*Options → Modules*); when a list is empty, Timotheos uses the first Bible in the Bible view's name menu that has the book. On computers, ticking two or more Bibles in a group pins them at the top with **↑ / ↓** buttons to set their order and shows them stacked one above another in a parallel hover popup. If no Bible has the book, Timotheos shows where to get Bibles.
 
 ### Download modules inside Timotheos
+
+![Timotheos Android In-App Module Downloads](images/android-download-modules.jpg)
+*Download free public-domain and openly licensed Bibles directly inside Timotheos from eBible.org or custom repositories.*
 
 *Modules → Download modules* lists modules you can fetch without leaving the app. Choose a **repository** at the top: **Timotheos** (from the author), **eBible.org** (Bibles in very many languages; type a language or a title to find one), or one you added with **Add a repository…**.
 
