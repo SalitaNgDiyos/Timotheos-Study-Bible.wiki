@@ -24,6 +24,10 @@
 
 ## Touch
 
+<img src="images/android-verse-menu.jpg" alt="Timotheos Android Verse Menu" height="460">
+
+*Press and hold any verse to open the verse tools (copy, 5-colour highlight, underline, Read Aloud, compare, cross-references, commentary, note, dictionary lookup, and word correction).*
+
 - **Swipe** the text left or right: next or previous chapter.
 
 - **On the phone, taps work as before:** the computer's new *Click a word to look it up* setting and the "Add the … panel?" map are for the computer; on the phone each panel already fills the screen.
@@ -65,6 +69,14 @@
 ---
 
 ## Reading
+
+<img src="images/android-reading-view.jpg" alt="Timotheos Android Reading View Settings" height="460">
+
+*Reading View settings: switch Bibles, adjust text size, margins, line height, alignment, and toggle Strong’s numbers, morphology, interlinear, footnotes, headings, and words of Jesus.*
+
+<img src="images/android-strongs-lookup.jpg" alt="Timotheos Android Strong's Greek Lexicon Lookup" height="460">
+
+*Greek Strong’s lexicon lookup over Ang Malayang Biblia (light Parchment theme).*
 
 <img src="images/android-read-aloud.jpg" alt="Timotheos Android Read Aloud Player" height="460">
 
@@ -144,6 +156,10 @@
 ---
 
 ## Updates
+
+<img src="images/android-backup-restore.jpg" alt="Timotheos Android Backup and Restore" height="460">
+
+*Options → Backup & Restore (.tmbak): back up your settings, study data, Bibles, user modules, add-ons, and library modules before reinstalling or moving devices.*
 
 ### One reinstall for the new signing key (December 2026)
 
@@ -259,6 +275,10 @@ Tap a verse reference inside a word pop-up or a dictionary entry and the pop-up 
 <img src="images/android-download-modules.jpg" alt="Timotheos Android In-App Module Downloads" height="460">
 
 *Download free public-domain and openly licensed Bibles directly inside Timotheos from eBible.org or custom repositories.*
+
+<img src="images/android-salitangdiyos-repo.jpg" alt="Timotheos SalitaNgDiyos Official Repository" height="460">
+
+*SalitaNgDiyos Official repository inside Timotheos (Ang Malayang Biblia and official modules).*
 
 *Modules → Download modules* lists modules you can fetch without leaving the app. Choose a **repository** at the top: **Timotheos** (from the author), **eBible.org** (Bibles in very many languages; type a language or a title to find one), or one you added with **Add a repository…**.
 
