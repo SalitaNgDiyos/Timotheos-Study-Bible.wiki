@@ -49,7 +49,7 @@ Each Bible is read in a **Bible view** of its own; the views stand side by side 
 
 - **Verse-range & whole-chapter pop-ups:** Hover any Bible reference link (including ranges such as *Num 17:1–13* or whole chapters such as *Exod 28*) to preview the full passage in a resizable pop-up.
 
-- **Read Aloud & Piper natural voices:** Click the speaker icon (or the voice dropdown beside it) in any Bible View, Book Module, or Library panel to listen offline using system voices or downloadable Piper neural voices.
+- **Read Aloud & Piper natural voices:** Click the speaker icon (or the voice dropdown beside it) in any Bible View or Library panel to listen offline using system voices or downloadable Piper neural voices.
 
 
 ---

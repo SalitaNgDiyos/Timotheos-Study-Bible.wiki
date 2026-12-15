@@ -1,7 +1,7 @@
 ## Skins and Options
 
-![Timotheos Options, Add-ons and Privacy](images/desktop-options-addons.svg)
-*Options: Skins & colours, Fonts, Modular Add-ons (.tmskin, .tmfont, .tmx, .tmpkg), Offline-by-default Internet gate, and PC Config Sync.*
+![Timotheos Options, Add-ons and Sync](images/desktop-options-addons.svg)
+*Options: Skins & colours, Fonts, Modular Add-ons (.tmskin, .tmfont, .tmpkg), Backup & Restore, and PC Config Sync.*
 
 **Skin** on the toolbar switches between eight skins: Parchment, Office Blue, Sampaguita, Narra, Sepia, and the dark Slate, Midnight and Dusk. The title bar, menus and panel captions take the skin's colours.
 
@@ -68,15 +68,13 @@ If you use Firefox on this computer, Timotheos can copy the themes you installed
 
 - Working modules directory (change where imported, downloaded, and user modules are stored, or reset to default) and additional Module folders (add, remove, rescan).
 
-### Modular Add-ons, Privacy & PC Config Sync
+### Modular Add-ons, Diagnostics & PC Config Sync
 
-- **Add-ons (Options → Add-ons):** Extend Timotheos with free community packs: zero-JS `.tmskin` themes/phone presets/icon packs, zero-JS `.tmfont` script font packs, `.tmx` extensions, and `.tmpkg` bundles. Install via **Install add-on…** or drag and drop directly onto the window.
+- **Add-ons (Options → Add-ons):** Extend Timotheos with free community packs: zero-JS `.tmskin` themes/phone presets/icon packs, zero-JS `.tmfont` script font packs, and `.tmpkg` bundles (`.tmx` extension manifests can be registered; extension runtime is planned for Phase 2). Install via **Install add-on…** or drag and drop directly onto the window.
 
-- **Internet & Privacy (offline by default):** All network activity (update checks, online module downloads, cloud sync) stays completely disabled until you explicitly enable Internet access in *Options → Internet & Privacy*.
+- **PC Config Sync (Options → Sync (PC)):** Synchronize panel layouts, skins, fonts, colours, and preferences across computers via Google Drive, Dropbox, or OneDrive without blocking the interface.
 
-- **PC Config Sync (Options → Sync):** Synchronize panel layouts, skins, fonts, colours, and preferences across computers via Google Drive, Dropbox, or OneDrive without blocking the interface.
-
-- **Crash Report Tracker (Help → About):** Records diagnostic reports locally to help troubleshoot issues; nothing is ever sent automatically.
+- **Crash & Problem Report Tracker (Help → About → View crash tracker…):** Records diagnostic reports locally to help troubleshoot issues; nothing is ever sent automatically.
 
 
 ---
@@ -93,7 +91,7 @@ If you use Firefox on this computer, Timotheos can copy the themes you installed
 
 - **Add a repository…**: paste the address of a catalog that another site publishes for Timotheos. *Remove this one* takes it out of the list again.
 
-Click **Download** beside a module. Timotheos fetches it, imports it and says when it is in your library. In this window Timotheos uses the internet only when you ask. (The only other time is the look for a new version of Timotheos itself, see *Check for updates*.) Nothing about you or your study is sent.
+Click **Download** beside a module. Timotheos fetches it, imports it and says when it is in your library. In this window Timotheos uses the internet only when you ask. (Other network features are checking for Timotheos and AMB updates, downloading optional Piper Read Aloud voices, and optional PC Config Sync.) Nothing about you or your study is sent to Timotheos.
 
 **Making a catalog.** A catalog is a small text file (JSON) on a web site with an `https` address: `{ "name": "…", "about": "…", "modules": [ { "title": "…", "url": "https://…/module.ont", "language": "…", "kind": "Bible", "description": "…", "licence": "…", "size": 1234567 } ] }`. Only `title` and `url` are needed. List only modules you have the right to share.
 
@@ -158,7 +156,7 @@ Modules often come packed. Timotheos opens these directly, so you do not need to
 
 ### Rearranged Bibles (.order file)
 
-iBiblia can rearrange the books, chapters and verses of a Bible and export it with a small companion file named like the module, ending in `.order`. Choose both files in *File > Import Modules* (or drop them on the window): Timotheos copies the order file next to the module and the Bible view then follows that order, including the book list and the previous/next chapter buttons. The verse numbers are not changed, only where they appear. Importing a newer module without its order file removes the old arrangement. Programs that do not know the file, such as theWord, simply show the normal order. Searches and links still go by the original reference, so they may not land on a moved verse.
+The Bible Maker (TBM, formerly iBiblia) can rearrange the books, chapters and verses of a Bible and export it with a small companion file named like the module, ending in `.order`. Choose both files in *File > Import Modules* (or drop them on the window): Timotheos copies the order file next to the module and the Bible view then follows that order, including the book list and the previous/next chapter buttons. The verse numbers are not changed, only where they appear. Importing a newer module without its order file removes the old arrangement. Programs that do not know the file, such as theWord, simply show the normal order. Searches and links still go by the original reference, so they may not land on a moved verse.
 
 ### Importing documents (.txt .rtf .docx .odt)
 

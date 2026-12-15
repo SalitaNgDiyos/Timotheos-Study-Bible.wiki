@@ -1,8 +1,8 @@
 ## Getting started
 
-- Install Timotheos with its installer (Windows) or its package (Linux: a `.deb`, or the `.AppImage`) and start it. On Windows, SmartScreen may warn the first time because the program is not code-signed: choose *More info → Run anyway*.
+- Install Timotheos with its installer or portable zip (Windows: `-setup.exe` or `_Portable.zip`) or its package (Linux: `.deb` or portable `.tar.gz`) and start it. On Windows, SmartScreen may warn the first time because the program is not code-signed: choose *More info → Run anyway*.
 
-- Timotheos comes with one Bible, *Ang Malayang Biblia* (New Testament). When Internet access is enabled in *Options → Internet & Privacy*, it can check for live translation updates on startup and update itself silently in-place. Bring in your own modules in either of two ways:
+- Timotheos comes with one Bible, *Ang Malayang Biblia* (New Testament), which can check for live translation updates on startup and update itself silently in-place. Bring in your own modules in either of two ways:
  **Import** (toolbar, *File → Modules → Import…*, <kbd>Ctrl+I</kbd>), or drag module files onto the window. Timotheos checks each file and copies the ones it can use into its own library. A report then says, for every file, what it was recognised as, or why it was not imported. `.zip` and theWord `.twzip` files are unpacked.
 
 - **Options → Modules → Add folder…** (<kbd>Ctrl+O</kbd>) reads modules where they already are, in any folder you choose, without copying them. Sub-folders across nested levels (including OS links, Windows `.lnk` shortcuts and `.timotheos-link` folder links) are searched too, and sub-folders or links whose name or target starts with `-` or `.` are skipped (a folder meant to be ignored).
@@ -17,7 +17,7 @@
 ## The screen
 
 ![Timotheos Desktop Workspace](images/desktop-workspace.svg)
-*Desktop workspace: Bible Tree, multi-Bible view with Strong’s & morphology, live word pop-ups, Book Modules, and Commentaries.*
+*Desktop workspace: Bible Tree, multi-Bible view with Strong’s & morphology, live word pop-ups, Library, and Commentaries.*
 
 - **Title bar**: the **File**, **View** and **Help** menus (<kbd>Alt+F</kbd>, <kbd>Alt+V</kbd>, <kbd>Alt+H</kbd>). It takes the colours of your skin.
 
@@ -34,7 +34,7 @@
 
 - **Bible view** in the middle, with the book and chapter in its caption and **A− / A+** for the text size.
 
-- **Panels** around it: *Bible Tree*, *Commentary*, *Library*, *Book Module* (unlimited instances), *Bible search*, *Book search*, *My Study*, and *Parallel Bibles* (from *Layout & Panels*).
+- **Panels** around it: *Bible Tree*, *Commentary*, *Library*, *Bible search*, *Book search*, *My Study*, and *Parallel Bibles* (from *Layout & Panels*).
 
 - **Status bar** at the bottom: the current verse and how many modules are loaded. It can be turned off in Options.
 
@@ -72,13 +72,13 @@
 
     Double-click a caption to float it or dock it again.
 
-- **Adding and moving panels (improved 0.6.95):** open *View → Layout & Panels…*, then **click, hold, and drag** any panel kind (Bible View, Book Module, Bible Tree, Commentary, Library, Bible search, Book search, My Study, or Parallel Bibles) onto an available empty space at least 1&Prime; × 1&Prime; in size. The menu stays on top while you drag and available empty spaces highlight with a green border. Only the dropped panel sizes itself into that space; other panels stay in place without moving or splitting. If no empty space is available yet, the menu shows a notice reminding you to enable **Edit Layout** and move or resize panels to open space.
+- **Adding and moving panels (improved 0.6.95):** open *View → Layout & Panels…*, then **click, hold, and drag** any panel kind (Bible View, Bible Tree, Commentary, Library, Bible search, Book search, My Study, or Parallel Bibles) onto an available empty space at least 1&Prime; × 1&Prime; in size. The menu stays on top while you drag and available empty spaces highlight with a green border. Only the dropped panel sizes itself into that space; other panels stay in place without moving or splitting. If no empty space is available yet, the menu shows a notice reminding you to enable **Edit Layout** and move or resize panels to open space.
 
 - **Edit Layout:** switch on **Edit Layout** in the *View → Layout & Panels…* window (or *Options → Layout & toolbar*) while arranging to pull any panel edge inward without stretching its neighbour—opening empty spaces between or around panels—and to keep a panel's old space open when you move or close it. Switch it off when done to return to linked dividers and automatic gap-filling.
 
 - **Closing a panel:** the panel closes and an **empty space** stays where it was; no other panel moves or grows. This is so for Bible views too: closing one Bible view leaves its own place empty, and the other views stay where they are. Fill the empty space by dragging a panel in from *View → Layout & Panels…*, or choose a layout there.
 
-- **Add Panel and Split Space:** every empty space (the one a closed panel leaves, or a place made with Split Space) shows two links: **Add Panel** lists every panel (Bible View, Book Module, Bible Tree, Commentary, Library, Bible search, Book search, My Study, Parallel Bibles); the one you pick fills exactly that space and no other panel moves or grows. **Split Space** opens the grid picker (rest the mouse to preview, click to choose how many columns × rows, only as many as fit) and divides the space into empty places, each with its own links. When a space is too small to split, only **Add Panel** shows. Both work with Edit Layout on or off; you can still drag a panel in too.
+- **Add Panel and Split Space:** every empty space (the one a closed panel leaves, or a place made with Split Space) shows two links: **Add Panel** lists every panel (Bible View, Bible Tree, Commentary, Library, Bible search, Book search, My Study, Parallel Bibles); the one you pick fills exactly that space and no other panel moves or grows. **Split Space** opens the grid picker (rest the mouse to preview, click to choose how many columns × rows, only as many as fit) and divides the space into empty places, each with its own links. When a space is too small to split, only **Add Panel** shows. Both work with Edit Layout on or off; you can still drag a panel in too.
 
 - **Change grid…:** each block of empty places has its own **Change grid…** button at its top. The picker starts at the block's present grid; as the mouse moves over it, the block changes on screen at once, and a click keeps it. **Cancel** (or Esc) puts it back. Only that block changes; the open panels and other blocks stay. The small **×** beside it removes that block's empty places.
 

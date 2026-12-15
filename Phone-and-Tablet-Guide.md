@@ -5,7 +5,7 @@
 ![Timotheos Phone Startup Welcome and Quiet Time Mode](images/phone-welcome-quiettime.svg)
 *Phone Startup Welcome prompt (Last session, What’s on your mind?, Interesting Bible topics) and Quiet Time Mode (Auto-DND & edge-to-edge reading).*
 
-- Timotheos comes with one Bible, *Ang Malayang Biblia* (New Testament), so there is something to read at once (and when Internet access is enabled in *Options → Internet & Privacy*, it can update itself whenever a newer edition is published). Phones start in **Quiet Reader**: only the text and one floating button, with the tools a tap, a hold or a swipe away. Tablets start in the **Tablet Workbench**, the computer's panels with touch-friendly buttons. *Change screen* (in *More* or in *Help*) switches between the two. Clear Tabs and Study Desk were retired: a phone that used one now opens in Quiet Reader and is told so once.
+- Timotheos comes with one Bible, *Ang Malayang Biblia* (New Testament), so there is something to read at once (and it can update itself whenever a newer edition is published). Phones start in **Quiet Reader**: only the text and one floating button, with the tools a tap, a hold or a swipe away. Tablets start in the **Tablet Workbench**, the computer's panels with touch-friendly buttons. *Change screen* (in *More* or in *Help*) switches between the two. Clear Tabs and Study Desk were retired: a phone that used one now opens in Quiet Reader and is told so once.
 
 - The **tour** shows the main buttons the first time you start: the screen dims, the real button glows and a bubble explains it. You can tap the glowing button, go *Back* or *Next*, or **Skip** at any time. *Don't show tours again* turns tours off, and so does the switch in *Options*. *More → Start the tour* plays it again. After an update a short tour shows what is new.
 
@@ -28,9 +28,7 @@
 
 - **On the phone, taps work as before:** the computer's new *Click a word to look it up* setting and the "Add the … panel?" map are for the computer; on the phone each panel already fills the screen.
 
-- **Tap a word**: a small pop-up with its dictionary entries. Drag it by its top bar to move it. Timotheos remembers where you put it. Throw it off the screen to close it. *Dictionary* opens the full entry, and *Find* searches for the word.
-
-- **Hold a verse**: its tools (copy, highlight, underline, read aloud, compare, cross-references, commentary, note, bookmark, add to a list and more).
+- **Hold a verse**: opens the verse tools (copy, highlight, underline, read aloud, compare, cross-references, commentary, dictionary lookup, note, bookmark, add to a list and more). Tapping a word in the Bible view does not open a word lookup popup on phones.
 
 - **Pinch** with two fingers: the Bible or book text gets larger or smaller. The buttons and menus keep their size.
 
@@ -75,7 +73,7 @@
 
 - The text flows in paragraphs. A new line or paragraph starts only where the Bible module puts one.
 
-- **Read aloud** reads from the selected verse and goes on into the next chapter. Its settings choose a voice for each language, the speed, and whether to repeat a chapter or a range of verses. The voices are the ones your phone has.
+- **Read aloud** reads from the selected verse and goes on into the next chapter. Its settings choose a voice for each language, the speed, and whether to repeat a chapter or a range of verses. You can use your phone's built-in voices or downloadable offline Piper neural voices.
  **It keeps going in the background.** A background service reads, so it carries on when the screen is locked or you are in another app. The next verses are lined up ahead, so there are no gaps between them, and the next fifteen chapters are lined up ahead so reading continues cleanly to the end of the Bible. Tapping another verse or moving to another chapter or book while reading moves narration there immediately.
 
 - **Player in the notification and on the lock screen:** previous verse, pause, next verse and stop. The first time, Android asks to allow notifications: choose Allow.
@@ -147,7 +145,7 @@ Timotheos for Android now has a new, safer signing key. Android cannot install i
 
 - On the first screen tap **Restore from backup…** and choose your file.
 
-By default all Internet activity is turned off (*Options → Internet & Privacy*). When Internet access is enabled, a new version number of Timotheos is released once a day, at 12 am Manila time, on days with changes. Fixes made during the day come at once as **builds** of the same version (for example *0.6.189 · build 812*): the card at start-up and *More → Help → Check for updates* offer them, so you can update whenever you choose. Untick *Include today's builds* there to get only the daily releases.
+A new version number of Timotheos is released once a day, at 12 am Manila time, on days with changes. Fixes made during the day come at once as **builds** of the same version (for example *0.6.189 · build 812*): the card at start-up and *More → Help → Check for updates* offer them, so you can update whenever you choose. Untick *Include today's builds* there to get only the daily releases.
 
 
 ---
@@ -164,7 +162,7 @@ SWORD Bibles, commentaries, dictionaries and general books (CrossWire) import li
 
 ### Rearranged Bibles on the phone
 
-A Bible exported from iBiblia with a companion `.order` file is imported in *Modules → Import modules*: choose the module and its `.order` file together. The Bible view then shows the books, chapters and verses in your arrangement, as in iBiblia. Searches and links still use the original reference.
+A Bible exported from The Bible Maker (TBM, formerly iBiblia) with a companion `.order` file is imported in *Modules → Import modules*: choose the module and its `.order` file together. The Bible view then shows the books, chapters and verses in your arrangement, as in TBM. Searches and links still use the original reference.
 
 ### Importing documents on the phone
 
@@ -181,10 +179,6 @@ Open *Modules → Import modules* and choose a `.docx`, `.odt`, `.rtf` or `.txt`
 - Timotheos copies them into its own folder and tells you what it imported. A folder cannot be added on the phone, because Android does not let an app read another app's folder.
 
 They are read-only. Dictionary topic lists are in alphabetical order, and typing in a dictionary's Filter box narrows the list.
-
-### Sub-folders in modules folders
-
-Every sub-folder inside a modules folder (and inside the imported modules folder) is searched across nested levels (up to 256 levels deep), including linked sub-folders, Windows `.lnk` shortcuts and `.timotheos-link` folder links. Sub-folders and links whose name or target starts with `-` or `.` are skipped, as folders meant to be ignored. Archives placed inside sub-folders (including linked sub-folders) are unpacked automatically at start and immediately when you click *Rescan* (which also recovers any missing unpacked module file from its archive). When a sub-folder holds separate single-file USFM Bibles, each one is listed as its own Bible; when a sub-folder holds per-book USFM files of one Bible (including files saved with a UTF-8 BOM), they are read together as a single Bible while any deeper sub-folders inside it are still searched.
 
 ### Paragraph formatting per theWord rules
 
@@ -220,7 +214,7 @@ Tapping a word in the Bible view no longer opens a word lookup popup on any phon
 
 ### Parallel Bibles on the phone
 
-The top of Parallel Bibles is made for the thumb: one large bar with the chapter arrows ‹ › on either side of the verse (tap the verse to choose any book, chapter and verse). Under it are the set (tap it to choose another set), the recent passages and More (⋯), which holds Columns or Stacked, Differences, Follow, Auto save and the Show switches. The verse arrows ˄ ˅ float at the bottom right of the screen. Pinch the text with two fingers to make it bigger or smaller; the size is remembered.
+Open **More → Parallel Bibles**. The first time, it asks for a name or kind (optional) and 2 to 8 Bibles (▲ ▼ set the order); with two or more saved sets it asks which one to open. The top bar is made for the thumb: chapter arrows ‹ › on either side of the verse (tap the verse to choose any book, chapter and verse), the set button underneath, recent passages, and More (⋯) for **Stacked** (default on phones) or **Columns** (swipe sideways), **≠ Differences**, Follow, Auto save, and Show switches. Tap a Bible's name to make it the ★ Bible for Differences. Press and hold a verse for the verse menu, pinch with two fingers to resize text, and use the floating verse arrows ˄ ˅ at the bottom right. If a Bible in the set is missing or hidden, tap **Remove from set** or **×** on the notice bar.
 
 ### Back and forward
 
@@ -234,13 +228,9 @@ At the end of a chapter, *All chapters* opens the chapters of the book you are r
 
 A USFM or USFX Bible shows its own book names and its own book order (Options → Apocrypha placement → As in the Bible).
 
-### Parallel Bibles
-
-Open the menu of your screen (Layout, More or the command list) and choose **Parallel Bibles**. The first time, it asks for a name or kind (optional) and the Bibles (2 to 8; ▲ ▼ set the order). With two or more saved sets it asks which one to open. On the phone it starts **Stacked**: each verse with every Bible under it; **Columns** puts them side by side (swipe sideways). Tap a Bible's name to make it the ★ Bible for **≠ Differences**. Press and hold (or right-click) a verse for the same menu as in a Bible view. If a Bible in the set is missing or hidden, tap **Remove from set** or **×** on the notice bar.
-
 ### Panel layouts on computer vs. phone
 
-On computers, *Edit Layout*, smart empty-space drop zones, the optional 4×3 snap grid, and real miniature layout thumbnails let you freely carve spaces and arrange multiple panels side by side. On phones, Timotheos keeps the streamlined phone screens (*Quiet Reader*, *Clear Tabs*, *Study Desk*) with split-screen parallel Bibles.
+On computers (and tablets using *Tablet Workbench*), *Edit Layout*, smart empty-space drop zones, the optional snap grid, and real miniature layout thumbnails let you freely arrange multiple panels side by side. On phones, Timotheos uses the streamlined *Quiet Reader* screen with *Parallel Bibles* for comparing up to 8 translations.
 
 ### Verse links in a module
 
@@ -254,7 +244,7 @@ Tap a verse reference inside a word pop-up or a dictionary entry and the pop-up 
 
 *Modules → Download modules* lists modules you can fetch without leaving the app. Choose a **repository** at the top: **Timotheos** (from the author), **eBible.org** (Bibles in very many languages; type a language or a title to find one), or one you added with **Add a repository…**.
 
-Tap **Download** beside a module. You can start several at once; each row shows its own progress and a **Stop** button. Timotheos fetches them, imports them one after the other and says when each is in your library. A whole Bible is a few megabytes. In this window Timotheos uses the internet only when you ask. (The only other time is the look for a new version of Timotheos itself.)
+Tap **Download** beside a module. You can start several at once; each row shows its own progress and a **Stop** button. Timotheos fetches them, imports them one after the other and says when each is in your library. A whole Bible is a few megabytes. In this window Timotheos uses the internet only when you ask. (Other network features are checking for Timotheos and AMB updates and downloading optional Piper Read Aloud voices.)
 
 ### Where to get modules
 
