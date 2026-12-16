@@ -1,5 +1,6 @@
 ### Timotheos User Guide
 - [[Home]]
+- [[Video Walkthroughs|Video-Walkthroughs]]
 
 **Desktop (PC & macOS)**
 - [[Getting Started & Interface|Desktop-Getting-Started]]
