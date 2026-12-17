@@ -2,9 +2,9 @@
 
 Welcome to the official **Timotheos Study Bible** documentation, automatically kept in sync with Timotheos's built-in User Guide (`app/renderer/guide.html`).
 
-Timotheos (BETA) is a free, offline Bible study program (`AGPL-3.0-or-later`) for **Windows, Linux, and Android** (with experimental macOS test builds) that reads **theWord**, **e-Sword** (unencrypted), **MySword**, **SWORD (CrossWire)**, **USFM**, and **USFX** modules, and lets you create theWord user modules (`.cmt.twm`, `.dct.twm`, `.gbk.twm`, `.xrefs.twm`) and USFM Bibles from imported documents.
+Timotheos is a free, offline-first Bible study program (`AGPL-3.0-or-later`) for **Windows, Linux, macOS, and Android** that reads and creates **theWord**, **e-Sword**, **MySword**, **SWORD**, and **USFM** modules.
 
-## Desktop Guide (Windows & Linux)
+## Desktop Guide (Windows, Linux, macOS)
 - [[Getting Started & Interface|Desktop-Getting-Started]] — First launch, screen layout, and moving/arranging dockable panels
 - [[Reading & Parallel Bibles|Desktop-Reading-and-Parallel-Bibles]] — Navigating passages, Bible views, Parallel Bibles, text size, and copying verses
 - [[Words, Library, Search & Study|Desktop-Words-Library-and-Study]] — Dictionaries, commentaries, highlights, notes, bookmarks, verse lists, reading plans, and searching
