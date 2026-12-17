@@ -1,8 +1,7 @@
 ### Timotheos User Guide
 - [[Home]]
-- [[Video Walkthroughs|Video-Walkthroughs]]
 
-**Desktop (PC & macOS)**
+**Desktop (Windows & Linux)**
 - [[Getting Started & Interface|Desktop-Getting-Started]]
 - [[Reading & Parallel Bibles|Desktop-Reading-and-Parallel-Bibles]]
 - [[Words, Library, Search & Study|Desktop-Words-Library-and-Study]]

@@ -1,144 +1,150 @@
-# Phone & Tablet Guide (Android)
+# Timotheos on Phone & Tablet (Android)
 
 ## Getting started
 
-![Timotheos Phone Startup Welcome and Quiet Time Mode](https://raw.githubusercontent.com/SalitaNgDiyos/Timotheos-Study-Bible/Timotheos-XPC/app/renderer/guide-img/phone-welcome-quiettime.svg)
+![Timotheos Phone Startup Welcome and Quiet Time Mode](images/phone-welcome-quiettime.svg)
 *Phone Startup Welcome prompt (Last session, What’s on your mind?, Interesting Bible topics) and Quiet Time Mode (Auto-DND & edge-to-edge reading).*
 
-  - Timotheos comes with one Bible, *Ang Malayang Biblia* (New Testament), so there is something to read at once (and when Internet access is enabled in *Options → Internet & Privacy*, it can update itself whenever a newer edition is published). Phones start in **Quiet Reader**: only the text and one floating button, with the tools a tap, a hold or a swipe away. Tablets start in the **Tablet Workbench**, the computer's panels with touch-friendly buttons. *Change screen* (in *More* or in *Help*) switches between the two. Clear Tabs and Study Desk were retired: a phone that used one now opens in Quiet Reader and is told so once.
+- Timotheos comes with one Bible, *Ang Malayang Biblia* (New Testament), so there is something to read at once (and when Internet access is enabled in *Options → Internet & Privacy*, it can update itself whenever a newer edition is published). Phones start in **Quiet Reader**: only the text and one floating button, with the tools a tap, a hold or a swipe away. Tablets start in the **Tablet Workbench**, the computer's panels with touch-friendly buttons. *Change screen* (in *More* or in *Help*) switches between the two. Clear Tabs and Study Desk were retired: a phone that used one now opens in Quiet Reader and is told so once.
 
-  - The **tour** shows the main buttons the first time you start: the screen dims, the real button glows and a bubble explains it. You can tap the glowing button, go *Back* or *Next*, or **Skip** at any time. *Don't show tours again* turns tours off, and so does the switch in *Options*. *More → Start the tour* plays it again. After an update a short tour shows what is new.
+- The **tour** shows the main buttons the first time you start: the screen dims, the real button glows and a bubble explains it. You can tap the glowing button, go *Back* or *Next*, or **Skip** at any time. *Don't show tours again* turns tours off, and so does the switch in *Options*. *More → Start the tour* plays it again. After an update a short tour shows what is new.
 
-  - Bring in your modules with *Modules → Import*: choose theWord or e-Sword files on your phone. Timotheos checks each file, keeps a copy of the ones it can use, and tells you why any file was not imported. `.zip` and `.twzip` files are unpacked.
+- Bring in your modules with *Modules → Import*: choose theWord or e-Sword files on your phone. Timotheos checks each file, keeps a copy of the ones it can use, and tells you why any file was not imported. `.zip` and `.twzip` files are unpacked.
 
-  - Tap the Bible's short name (for example **KJV**) to choose another Bible.
+- Tap the Bible's short name (for example **KJV**) to choose another Bible.
 
 ### Startup Welcome & Quiet Time Mode
 
-  - **Startup Welcome prompt:** Each time you open the phone app, choose **Go back to last session**, **What’s on your mind?** (type 1–2 words and pick any installed Bible, All Bibles, or Books to search), or **Give me some interesting Bible topics** (curated OT & NT passages with shuffle). Toggle on or off anytime.
+- **Startup Welcome prompt:** Each time you open the phone app, choose **Go back to last session**, **What’s on your mind?** (type 1–2 words and pick any installed Bible, All Bibles, or Books to search), or **Give me some interesting Bible topics** (curated OT & NT passages with shuffle). Toggle on or off anytime.
 
-  - **Quiet Time Mode:** Distraction-free reading with automatic Android Do Not Disturb (choose *Notifications only*, *Calls & notifications*, or *Silence everything* while keeping Read Aloud audible), edge-to-edge hidden top status bar, and an option to **include or exclude non-Bible books (Library & Books)**. Everything restores automatically when you leave Timotheos or turn Quiet Time Mode off.
+- **Quiet Time Mode:** Distraction-free reading with automatic Android Do Not Disturb (choose *Notifications only*, *Calls & notifications*, or *Silence everything* while keeping Read Aloud audible), edge-to-edge hidden top status bar, and an option to **include or exclude non-Bible books (Library & Books)**. Everything restores automatically when you leave Timotheos or turn Quiet Time Mode off.
+
+
+---
 
 ## Touch
 
-  - **Swipe** the text left or right: next or previous chapter.
+- **Swipe** the text left or right: next or previous chapter.
 
-  - **On the phone, taps work as before:** the computer's new *Click a word to look it up* setting and the "Add the … panel?" map are for the computer; on the phone each panel already fills the screen.
+- **On the phone, taps work as before:** the computer's new *Click a word to look it up* setting and the "Add the … panel?" map are for the computer; on the phone each panel already fills the screen.
 
-  - **Tap a word**: a small pop-up with its dictionary entries. Drag it by its top bar to move it. Timotheos remembers where you put it. Throw it off the screen to close it. *Dictionary* opens the full entry, and *Find* searches for the word.
+- **Tap a word**: a small pop-up with its dictionary entries. Drag it by its top bar to move it. Timotheos remembers where you put it. Throw it off the screen to close it. *Dictionary* opens the full entry, and *Find* searches for the word.
 
-  - **Hold a verse**: its tools (copy, highlight, underline, read aloud, compare, cross-references, commentary, note, bookmark, add to a list and more).
+- **Hold a verse**: its tools (copy, highlight, underline, read aloud, compare, cross-references, commentary, note, bookmark, add to a list and more).
 
-  - **Pinch** with two fingers: the Bible or book text gets larger or smaller. The buttons and menus keep their size.
+- **Pinch** with two fingers: the Bible or book text gets larger or smaller. The buttons and menus keep their size.
 
-  - **Popups go back the way they came.** Drag a sheet from the bottom back down, a list that dropped from the top bar back up, a page from the right back to the right, and a drawer back to its side. You don't need the ✕. A list inside a popup scrolls first; drag again once it is at its end.
+- **Popups go back the way they came.** Drag a sheet from the bottom back down, a list that dropped from the top bar back up, a page from the right back to the right, and a drawer back to its side. You don't need the ✕. A list inside a popup scrolls first; drag again once it is at its end.
 
-  - **Swipe up from the bottom edge**: the bottom bar (tab bar, capsule or dock) comes back after it hid while you read. A tap on the text brings it back too. The phone's own home gesture uses the lowest strip of the screen, so start just above it.
+- **Swipe up from the bottom edge**: the bottom bar (tab bar, capsule or dock) comes back after it hid while you read. A tap on the text brings it back too. The phone's own home gesture uses the lowest strip of the screen, so start just above it.
 
-  - The phone's **Back** button or gesture closes the topmost popup, page or drawer first.
+- The phone's **Back** button or gesture closes the topmost popup, page or drawer first.
+
+
+---
 
 ## Quiet Reader
 
-![Timotheos Phone Quiet Reader and Watchmaker Toolbar](https://raw.githubusercontent.com/SalitaNgDiyos/Timotheos-Study-Bible/Timotheos-XPC/app/renderer/guide-img/phone-quiet-reader.svg)
+![Timotheos Phone Quiet Reader and Watchmaker Toolbar](images/phone-quiet-reader.svg)
 *Quiet Reader with Watchmaker top toolbar (Brushed Metal & Matte Enamel keycaps), Paragraph / One-per-line mode, Floating Nav Pill, and Global Phone Skin Studio.*
 
-  - Tap the page to show the top strip: Back, Forward, the place, Search and More. It hides again by itself.
+- Tap the page to show the top strip: Back, Forward, the place, Search and More. It hides again by itself.
 
-  - Tap the place (for example *John 3*) to go to a book and chapter. Tap the Bible's short name beside it: the list of your Bibles drops down from under the strip, next to the name.
+- Tap the place (for example *John 3*) to go to a book and chapter. Tap the Bible's short name beside it: the list of your Bibles drops down from under the strip, next to the name.
 
-  - The big title at the top of the chapter works the same way. Its **Aa** button opens the reading view settings.
+- The big title at the top of the chapter works the same way. Its **Aa** button opens the reading view settings.
 
-  - The **capsule** at the bottom: previous and next chapter, the reference (tap it for Book → Chapter → Verse) and read aloud. While a chapter is read aloud, it becomes a player.
+- The **capsule** at the bottom: previous and next chapter, the reference (tap it for Book → Chapter → Verse) and read aloud. While a chapter is read aloud, it becomes a player.
 
-  - **More**: a search box for verses, books and commands, then Library, Bible search, Book search, Commentary, My Study, Parallel Bibles, Copy verses, Daily readings, Read aloud, Modules, Options and Help.
+- **More**: a search box for verses, books and commands, then Library, Bible search, Book search, Commentary, My Study, Parallel Bibles, Copy verses, Daily readings, Read aloud, Modules, Options and Help.
+
+
+---
 
 ## Reading
 
-![Timotheos Phone Reading View, Smart TV Presenter and Word Corrections](https://raw.githubusercontent.com/SalitaNgDiyos/Timotheos-Study-Bible/Timotheos-XPC/app/renderer/guide-img/phone-tools-tv.svg)
+![Timotheos Phone Reading View, Smart TV Presenter and Word Corrections](images/phone-tools-tv.svg)
 *Phone Reading View controls, Smart TV Landscape Presenter (Bible & Library Books + Piper Natural Voices), and Word Correction handoff (Email or silent TBM Developer Mode).*
 
-  - **Several Bibles**: **Parallel Bibles** shows up to 8 Bibles verse by verse (stacked on the phone). The older two-Bible view (one above the other) was removed in 0.6.126.
+- **Several Bibles**: **Parallel Bibles** shows up to 8 Bibles verse by verse (stacked on the phone). The older two-Bible view (one above the other) was removed in 0.6.126.
 
-  - **Reading view** (**Aa**): the Bible, text size, margins, line height and text alignment (left, centre, justified, right).
-    
+- **Reading view** (**Aa**): the Bible, text size, margins, line height and text alignment (left, centre, justified, right).
+ *Show in the text*: Strong's numbers, morphology, interlinear, footnotes, headings, words of Jesus, added words, cross-references, commentary marks, your highlights and notes, and the module's own tags (for checking a module).
 
-      - *Show in the text*: Strong's numbers, morphology, interlinear, footnotes, headings, words of Jesus, added words, cross-references, commentary marks, your highlights and notes, and the module's own tags (for checking a module).
+- *This view*: font, heading font, text colour, active verse colour, the highlighter and underline pens, moving with the other view, verse numbers and About this Bible.
 
-      - *This view*: font, heading font, text colour, active verse colour, the highlighter and underline pens, moving with the other view, verse numbers and About this Bible.
+- The text flows in paragraphs. A new line or paragraph starts only where the Bible module puts one.
 
-    
+- **Read aloud** reads from the selected verse and goes on into the next chapter. Its settings choose a voice for each language, the speed, and whether to repeat a chapter or a range of verses. The voices are the ones your phone has.
+ **It keeps going in the background.** A background service reads, so it carries on when the screen is locked or you are in another app. The next verses are lined up ahead, so there are no gaps between them, and the next fifteen chapters are lined up ahead so reading continues cleanly to the end of the Bible. Tapping another verse or moving to another chapter or book while reading moves narration there immediately.
 
-  - The text flows in paragraphs. A new line or paragraph starts only where the Bible module puts one.
+- **Player in the notification and on the lock screen:** previous verse, pause, next verse and stop. The first time, Android asks to allow notifications: choose Allow.
 
-  - **Read aloud** reads from the selected verse and goes on into the next chapter. Its settings choose a voice for each language, the speed, and whether to repeat a chapter or a range of verses. The voices are the ones your phone has.
-    
+- **Battery saver:** the first time you read aloud, Android asks whether Timotheos may run without battery restrictions: choose Allow. Later, find the same button in *Options → Read aloud → Background playback*. Xiaomi/Redmi phones also have their own setting that only you can change: *Settings → Apps → Timotheos → Battery saver → No restrictions*.
 
-      - **It keeps going in the background.** A background service reads, so it carries on when the screen is locked or you are in another app. The next verses are lined up ahead, so there are no gaps between them, and the next fifteen chapters are lined up ahead so reading continues cleanly to the end of the Bible. Tapping another verse or moving to another chapter or book while reading moves narration there immediately.
+- Open the app again while it is reading and it shows the player and marks the verse being read.
 
-      - **Player in the notification and on the lock screen:** previous verse, pause, next verse and stop. The first time, Android asks to allow notifications: choose Allow.
+- **Next chapter**: at the end of a chapter, a *Next chapter* card comes after the footnotes. Tap it to go on (or swipe).
 
-      - **Battery saver:** the first time you read aloud, Android asks whether Timotheos may run without battery restrictions: choose Allow. Later, find the same button in *Options → Read aloud → Background playback*. Xiaomi/Redmi phones also have their own setting that only you can change: *Settings → Apps → Timotheos → Battery saver → No restrictions*.
+- **Chapter buttons:** the capsule (Quiet Reader) and the reading bar have previous and next chapter buttons. If the Bible is New Testament only, the Old Testament books are not offered.
 
-      - Open the app again while it is reading and it shows the player and marks the verse being read.
-
-    
-
-  - **Next chapter**: at the end of a chapter, a *Next chapter* card comes after the footnotes. Tap it to go on (or swipe).
-
-  - **Chapter buttons:** the capsule (Quiet Reader) and the reading bar have previous and next chapter buttons. If the Bible is New Testament only, the Old Testament books are not offered.
-
-  - The Apocrypha sits between Malachi and Matthew, as in the 1611 King James Bible. *Options → Modules → Order of Old Testament Books* lets you switch between Original KJV 1611, Catholic, Septuagint (NETS or LXX Rahlfs), Greek Orthodox, or the Bible's own order, including *Sirach Prologue* (Chapter 0) and lettered LXX verses.
+- The Apocrypha sits between Malachi and Matthew, as in the 1611 King James Bible. *Options → Modules → Order of Old Testament Books* lets you switch between Original KJV 1611, Catholic, Septuagint (NETS or LXX Rahlfs), Greek Orthodox, or the Bible's own order, including *Sirach Prologue* (Chapter 0) and lettered LXX verses.
 
 ### Watchmaker toolbar, Movable Pills, Paragraphs, TV Presenter & Backup
 
-  - **Watchmaker top toolbar & Global Phone Skin:** Customize Bible backgrounds (10 curated themes, 9 surfaces, 7 tones), toolbar surfaces & tones, Brushed Metal or Matte Enamel abbreviated Bible keycaps, Left or Right menu button placement, toolbar scale (100%–160%), and the **Custom Skinning Tool** in *Options → Skin & colours*. Your chosen look applies globally across the Bible, Library, Books, Search, and menus.
+- **Watchmaker top toolbar & Global Phone Skin:** Customize Bible backgrounds (10 curated themes, 9 surfaces, 7 tones), toolbar surfaces & tones, Brushed Metal or Matte Enamel abbreviated Bible keycaps, Left or Right menu button placement, toolbar scale (100%–160%), and the **Custom Skinning Tool** in *Options → Skin & colours*. Your chosen look applies globally across the Bible, Library, Books, Search, and menus.
 
-  - **Movable & ±90° tiltable verse/Bible pill:** Press and hold the top verse/Bible pill (~350 ms) to drag it anywhere on screen (always safely clamped above bottom system navigation buttons). You can also tilt it **90° left** or **90° right**—or lock its position—in *Options → Skin & colours*.
+- **Movable & ±90° tiltable verse/Bible pill:** Press and hold the top verse/Bible pill (~350 ms) to drag it anywhere on screen (always safely clamped above bottom system navigation buttons). You can also tilt it **90° left** or **90° right**—or lock its position—in *Options → Skin & colours*.
 
-  - **Floating Nav Pill shapes & sizes:** Choose from **17 built-in designs** in *Options → Skin & colours*—*Classic Capsule*, 8 sculpted shapes (*Split Twin Pebbles*, *Stacked Vertical Totem*, *Liquid Mercury Drop*, *Clover D-Pad*, *Teardrop Leaf*, *Vertical Split Beads*, *Peanut Hourglass*, *Half-Moon Edge Dock*), and **8 Nature Edition SVG pills** (*Sunflower Bloom*, *Dove Wings*, *Monarch Butterfly*, *Olive Branch*, *Lotus Blossom*, *Cedar Crest*, *Honeybee Comb*, *Ocean Wave Crest*) with **Natural colors** or **Matched to skin** tinting—plus size scaling from **75% to 145%**. Third-party developers can also register custom pill add-ons via `window.TimotheosNavPills`.
+- **Floating Nav Pill shapes & sizes:** Choose from **17 built-in designs** in *Options → Skin & colours*—*Classic Capsule*, 8 sculpted shapes (*Split Twin Pebbles*, *Stacked Vertical Totem*, *Liquid Mercury Drop*, *Clover D-Pad*, *Teardrop Leaf*, *Vertical Split Beads*, *Peanut Hourglass*, *Half-Moon Edge Dock*), and **8 Nature Edition SVG pills** (*Sunflower Bloom*, *Dove Wings*, *Monarch Butterfly*, *Olive Branch*, *Lotus Blossom*, *Cedar Crest*, *Honeybee Comb*, *Ocean Wave Crest*) with **Natural colors** or **Matched to skin** tinting—plus size scaling from **75% to 145%**. Third-party developers can also register custom pill add-ons via `window.TimotheosNavPills`.
 
-  - **Paragraph toggle:** Switch between **¶ Paragraphs** (flowing prose) and **One per line** inside **Reading view**.
+- **Paragraph toggle:** Switch between **¶ Paragraphs** (flowing prose) and **One per line** inside **Reading view**.
 
-  - **Unified Search & Compact Parallel Bibles:** Tapping **Search** opens the full unified Bible, Book, and Verse Search panel directly with zero extra steps. **Parallel Bibles** uses compact headers on phones and supports a full long-hold verse menu (Copy, Highlights, Notes, Bookmarks, Cross-references, Commentaries, Dictionary/Strong’s lookup, and Search).
+- **Unified Search & Compact Parallel Bibles:** Tapping **Search** opens the full unified Bible, Book, and Verse Search panel directly with zero extra steps. **Parallel Bibles** uses compact headers on phones and supports a full long-hold verse menu (Copy, Highlights, Notes, Bookmarks, Cross-references, Commentaries, Dictionary/Strong’s lookup, and Search).
 
-  - **Backup & Restore on Android:** Back up settings, study data, selected Bibles, My User Modules, and Add-ons to any local folder (with folder creation and backup deletion) in *Options → Backup & Restore*. On a fresh install with no modules yet, tap **Restore from backup…** right on the start screen.
+- **Backup & Restore on Android:** Back up settings, study data, selected Bibles, My User Modules, and Add-ons to any local folder (with folder creation and backup deletion) in *Options → Backup & Restore*. On a fresh install with no modules yet, tap **Restore from backup…** right on the start screen.
 
-  - **Smart TV Presenter & Piper Natural Voices:** Present the active Bible verse—or the scrolled Library Book topic—in clean landscape slides to any Smart TV on your Wi-Fi, with offline Piper neural Read Aloud that continues playing even when the phone screen turns off.
+- **Smart TV Presenter & Piper Natural Voices:** Present the active Bible verse—or the scrolled Library Book topic—in clean landscape slides to any Smart TV on your Wi-Fi, with offline Piper neural Read Aloud that continues playing even when the phone screen turns off.
 
-  - **Book view long-press:** Press and hold any word inside a Library book to look it up in your dictionaries, find it in the Bible, or copy it to the clipboard.
+- **Book view long-press:** Press and hold any word inside a Library book to look it up in your dictionaries, find it in the Bible, or copy it to the clipboard.
 
-  - **Word Corrections & TBM Developer Mode:** Tap and hold any word and choose **Correct** to inspect TGBEL (GBL) lemma definitions and PMAD/RMAC morphology, suggest a revision, and send by email—or enable **Developer Mode** in Options to silently queue corrections directly for **The Bible Maker (TBM)**.
+- **Word Corrections & TBM Developer Mode:** Tap and hold any word and choose **Correct** to inspect TGBEL (GBL) lemma definitions and PMAD/RMAC morphology, suggest a revision, and send by email—or enable **Developer Mode** in Options to silently queue corrections directly for **The Bible Maker (TBM)**.
+
+
+---
 
 ## Library, search and study
 
-  - **Library**: your commentaries, dictionaries, books, devotionals and maps, in groups along the top (the same groups as on the computer). Tap **Groups…** under the list to make your own groups and choose the group of each module. Devotionals open at today's reading.
+- **Library**: your commentaries, dictionaries, books, devotionals and maps, in groups along the top (the same groups as on the computer). Tap **Groups…** under the list to make your own groups and choose the group of each module. Devotionals open at today's reading.
 
-  - **Topic outline**: in a dictionary or book whose topics have topics inside them, a ▶ arrow sits before each such topic with the number of entries under it in brackets. Tap the arrow to open or close that branch (you stay on the list); tap the name to read its page, which also opens its branch. The topic you are reading is highlighted with the branches above it open, and Timotheos remembers what you opened in each module. Long titles are not cut: swipe the list sideways. Lists without topics inside topics (Strong's numbers) stay plain lists.
+- **Topic outline**: in a dictionary or book whose topics have topics inside them, a ▶ arrow sits before each such topic with the number of entries under it in brackets. Tap the arrow to open or close that branch (you stay on the list); tap the name to read its page, which also opens its branch. The topic you are reading is highlighted with the branches above it open, and Timotheos remembers what you opened in each module. Long titles are not cut: swipe the list sideways. Lists without topics inside topics (Strong's numbers) stay plain lists.
 
-  - **Search**: the Bibles, or every library book. Some examples:
-    
+- **Search**: the Bibles, or every library book. Some examples:
+ `faith hope`: both words.
 
-      - `faith hope`: both words.
+- `"in the beginning"`: the exact phrase.
 
-      - `"in the beginning"`: the exact phrase.
+- `love*`: words that start with *love*.
 
-      - `love*`: words that start with *love*.
+- `G26` or `H430`: a Strong's number.
 
-      - `G26` or `H430`: a Strong's number.
+- **Study**: your notes, highlights, bookmarks, verse lists and reading plans. *Back up my study* saves them all as one file where you choose (for example Downloads or Drive); *Restore* reads such a file, also one made on a computer.
 
-    
+- **Cross-references** show as a small mark such as **†3** at the end of a verse; tap it to list them.
 
-  - **Study**: your notes, highlights, bookmarks, verse lists and reading plans. *Back up my study* saves them all as one file where you choose (for example Downloads or Drive); *Restore* reads such a file, also one made on a computer.
+- **Copy verses**: pick the range and the format. Ranges can run across chapters and books.
 
-  - **Cross-references** show as a small mark such as **†3** at the end of a verse; tap it to list them.
+- **Your own marks in books**: select words in a commentary or book and choose a colour, bold or underline. The module itself is not changed.
 
-  - **Copy verses**: pick the range and the format. Ranges can run across chapters and books.
 
-  - **Your own marks in books**: select words in a commentary or book and choose a colour, bold or underline. The module itself is not changed.
+---
 
 ## Updates
 
 By default all Internet activity is turned off (*Options → Internet & Privacy*). When Internet access is enabled, a new version number of Timotheos is released once a day, at 12 am Manila time, on days with changes. Fixes made during the day come at once as **builds** of the same version (for example *0.6.189 · build 812*): the card at start-up and *More → Help → Check for updates* offer them, so you can update whenever you choose. Untick *Include today's builds* there to get only the daily releases.
+
+
+---
 
 ## Modules
 
@@ -162,11 +168,11 @@ Open *Modules → Import modules* and choose a `.docx`, `.odt`, `.rtf` or `.txt`
 
 **Files without `.bbl` in the name.** Some MySword files are called just `Something.mybible`. Timotheos looks inside and reads them as a Bible, commentary, dictionary or book. Only a real personal-notes file is refused.
 
-  - Open *Modules → Import modules*. Android's file chooser opens.
+- Open *Modules → Import modules*. Android's file chooser opens.
 
-  - Browse to your MySword folder (for example `mysword/bibles`) and select the `.mybible` files.
+- Browse to your MySword folder (for example `mysword/bibles`) and select the `.mybible` files.
 
-  - Timotheos copies them into its own folder and tells you what it imported. A folder cannot be added on the phone, because Android does not let an app read another app's folder.
+- Timotheos copies them into its own folder and tells you what it imported. A folder cannot be added on the phone, because Android does not let an app read another app's folder.
 
 They are read-only. Dictionary topic lists are in alphabetical order, and typing in a dictionary's Filter box narrows the list.
 
@@ -248,17 +254,17 @@ Tap **Download** beside a module. You can start several at once; each row shows 
 
 *Modules → Where to get modules* opens this list with links you can tap:
 
-  - `wordmodules.com`: theWord modules.
+- `wordmodules.com`: theWord modules.
 
-  - `biblesupport.com`: e-Sword modules (MySword .mybible files work too).
+- `biblesupport.com`: e-Sword modules (MySword .mybible files work too).
 
-  - `ebible.org`: Bibles in very many languages. Download a translation as USFM (`_usfm.zip`) or USFX and import it as it is.
+- `ebible.org`: Bibles in very many languages. Download a translation as USFM (`_usfm.zip`) or USFX and import it as it is.
 
-  - Download the module in your phone's browser. It goes to Downloads. Do not open it.
+- Download the module in your phone's browser. It goes to Downloads. Do not open it.
 
-  - In Timotheos: *Modules → Import modules*, and choose the files in Downloads.
+- In Timotheos: *Modules → Import modules*, and choose the files in Downloads.
 
-  - Timotheos keeps its own copy and tells you what it imported.
+- Timotheos keeps its own copy and tells you what it imported.
 
 | Program | Kind | Files |
 | --- | --- | --- |
@@ -270,17 +276,23 @@ Tap **Download** beside a module. You can start several at once; each row shows 
 
 **Encrypted or locked modules are not opened.** Their licences forbid getting around that protection.
 
+
+---
+
 ## Notes and My Topical Verses
 
-  - Hold a verse and tap **Note**: a plain note that stays in My Study. Or tap **Add to My Topical Verses** in the same menu: it opens your topics one under the other (tap a topic to open it, then **Add here**, a subtopic or **Add subtopic…**; **New topic…** is at the bottom) and brings you to the window with the topic, subtopic and verse filled in.
+- Hold a verse and tap **Note**: a plain note that stays in My Study. Or tap **Add to My Topical Verses** in the same menu: it opens your topics one under the other (tap a topic to open it, then **Add here**, a subtopic or **Add subtopic…**; **New topic…** is at the bottom) and brings you to the window with the topic, subtopic and verse filled in.
 
-  - **Topic**: the main subject, up to 4 words. Topics you used before show as chips under the box and as suggestions: tap one to use it.
+- **Topic**: the main subject, up to 4 words. Topics you used before show as chips under the box and as suggestions: tap one to use it.
 
-  - **Subtopic**: a short heading, up to 5 words. Tap **Add a subtopic** (lower right) for up to 4 in one note; the **×** removes one. Subtopics you used under this topic before are suggested. The list in front of the box puts the subtopic *Under the topic* or *Inside:* another subtopic, as deep as you like.
+- **Subtopic**: a short heading, up to 5 words. Tap **Add a subtopic** (lower right) for up to 4 in one note; the **×** removes one. Subtopics you used under this topic before are suggested. The list in front of the box puts the subtopic *Under the topic* or *Inside:* another subtopic, as deep as you like.
 
-  - **Explanation**: what you learned from the verse. Then **Save**. In a plain note the Topic and Subtopic are optional; for My Topical Verses they are required.
+- **Explanation**: what you learned from the verse. Then **Save**. In a plain note the Topic and Subtopic are optional; for My Topical Verses they are required.
 
 Verses added to My Topical Verses are gathered by topic across the whole Bible. Open **My Topical Verses** from *Study → Notes → Open My Topical Verses* or from the Library, among your dictionaries. In *Study → Notes* switch between **By topic** and **By verse** and use the filter box. By topic is an outline: tap a topic or subtopic to open or close it. On a My Topical Verses page each verse has a pencil (edit or move it) and a bin (delete it, after asking), and each topic and subtopic heading has a pencil to rename it. The buttons in My Study are icons: hold your finger on one to see its name. *Export as a dictionary* and *Export as a commentary* save your notes as theWord files where you choose.
+
+
+---
 
 ## About
 
